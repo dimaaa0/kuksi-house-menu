@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { background: #111111; scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Montserrat', 'Inter', sans-serif; color: #f2f2f2; background: #111111; -webkit-tap-highlight-color: transparent; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.price { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid #F4B41A; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } html { scroll-behavior: auto; } }
