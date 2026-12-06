@@ -102,7 +102,7 @@ export default function Logo({ size = 120, steam = true, withText = true }) {
           textAnchor="middle"
           fontFamily="Montserrat, sans-serif"
           fontWeight="700"
-          fontSize="22"
+          fontSize="18"
           letterSpacing="3"
           fill="#fff"
         >
